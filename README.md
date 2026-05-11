@@ -240,7 +240,7 @@ Contributions are welcome! Please follow these guidelines:
 ---
 
 ## 📞 Support
-- **Author:** [pavanjarpula](https://github.com/pavanjarpula)
+- **Author:** [vishalbanoth](https://github.com/vishal2576)
 ---
 
 **🧩 "Every scramble has a solution within 20 moves. This solver finds it."**
